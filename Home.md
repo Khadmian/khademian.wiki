@@ -8,5 +8,5 @@ Welcome to the khademian wiki!
 
 
 
-{{Userbox|red|white|[[Image:habib2.jpg|58px]]|[[User:خادمیان]]}}
+{{Userbox|red|white|[[ا]]}}
 
