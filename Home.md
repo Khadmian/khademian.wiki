@@ -1,12 +1,12 @@
 Welcome to the khademian wiki!
 
 
-
-{{Userbox|red|white|[[File:حبیب خادمیان-1.jpg|خادمیان]]|[[User:خادمیان]]}}
-
+https://fa.m.wikipedia.org/wiki/کاربر:خادمیان
 
 
 
 
-{{Userbox|red|white|[[ا]]}}
+
+
+
 
